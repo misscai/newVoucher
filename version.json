@@ -1,6 +1,6 @@
 {
   "app_name": "清风财务凭证管理系统",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_date": "2026-12-22",
   "notes": "首个公开发布版本：凭证管理、收款账户、作废与月度统计、PDF 导出与打印、用户反馈、自动更新检查。",
   "download_url": "https://github.com/misscai/newVoucher/releases/download/v1.0.0/QingFengVoucher-1.0.0.exe",
